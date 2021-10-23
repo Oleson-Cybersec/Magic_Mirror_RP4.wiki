@@ -1,4 +1,3 @@
-# Intial Setup
 #### Table of Contents  
 [Physical](#physical)  |  [Software](#software)
 
