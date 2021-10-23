@@ -1,0 +1,1 @@
+If you didn't get a chance to look at my initial setup post, I'd recommend checking that out to make sure you at least have all the required items for this project.
