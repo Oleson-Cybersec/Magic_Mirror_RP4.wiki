@@ -28,7 +28,7 @@ For my project, I decided to create a stand-alone monitor with a Raspberry Pi4 a
     * Make sure you plug your power cable into this smart plug so you can turn your Raspberry Pi on and off via their app.
     * I'm using a "*Feit Electric Indoor Smart Plug*" with their app to accomplish this, but I'm sure they're plenty of similar options.
 ***
-#Purchase Recommendations
+# Purchase Recommendations
 * Raspberry Pi 3 or 4 - Model B
     * Most place will upcharge, but I didn't mind too much, I was just excited to start the project
     * You have a few options where you can buy your Pi, I bought mine on amazon, but there are others!
