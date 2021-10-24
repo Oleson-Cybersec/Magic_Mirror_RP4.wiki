@@ -53,6 +53,10 @@ For my project, I decided to create a stand-alone monitor with a Raspberry Pi4 a
 * Make sure that your peripherals have Plug-and-Play so that way, you don't need to download any drivers and will work immediately after you insert the USB dongle inside your Raspberry Pi's USB port!
     * https://www.target.com/p/logitech-wireless-keyboard-and-mouse/-/A-79778651
 
+**UGREEN Micro HDMI to HDMI Cable Adapter 4K 60Hz Ethernet Audio - 3ft**
+* RP4 Model B has a MicroHDMI port, while the monitor has an HDMI port
+* Please make sure that both ends of your cable are male-ends
+    * https://www.amazon.com/UGREEN-Adapter-Ethernet-Compatible-Raspberry/dp/B06WWQ7KLV/
 
 ***
 You can purchase some of these items in bundles that might save you some money. However, I recommend buying things separately if they don't have everything you want/need.
