@@ -1,17 +1,18 @@
 To begin this project, we're going to need to have all of the physical components to actually create it. Then we'll be downloading all the software-related content for the operating system.
-For my project, I decided to create a stand-alone monitor with a Raspberry Pi4 attached to the back with zip ties and some cable management. Make sure you have the following below:
+
+For my project, I decided to create a stand-alone monitor with a Raspberry Pi4 attached to the back with zip ties and some cable management. Most of the items will be required, and some optional. I made 2 categories for each Hardware & Accessories + Software section for everything required & optional for this project below:
 
 ![alt text](https://github.com/OlesonCrypto/Magic_Mirror_RP4/blob/main/Images/Physical_Requirements.PNG "Physical Requirements Needed")
 
 # Physical
 - [ ] Raspberry Pi 3/4 Model B (2+GB RAM)
-    * An RP3 Model-B would work just as great. I purchased an RP4 Model-B 4GB RAM. More RAM is generally better, but you can get away with 2GB for this project.
-- [ ] Heatsinks / Thermal Paste
-    * I highly recommend the RP heatsinks w/ tape over thermal paste as they provide more surface area to dissipate heat when powered on.
+  * An RP3 Model-B would work just as great. I purchased an RP4 Model-B 4GB RAM. More RAM is generally better, but you can get away with 2GB for this project.
+- [ ] Heatsinks / Thermal Paste (Can get with case purchase)
+  * I highly recommend the RP heatsinks w/ tape over thermal paste as they provide more surface area to dissipate heat when powered on.
 - [ ] Protective Case (Plastic > Aluminum)
 - [ ] Type-C Power Connector (5V 2.5A)
 - [ ] MicroSD Card (16GB)
-    * 16GB is a great amount. The operating system will take ~ 2 GB, and the files for the project won't be much larger than that.
+  * 16GB is a great amount. The operating system will take ~ 2 GB, and the files for the project won't be much larger than that.
 - [ ] MicroSD Card Reader
 - [ ] Micro-HDMI to HDMI (both male ends)
 - [ ] Monitor (HDMI female end)
@@ -24,8 +25,26 @@ For my project, I decided to create a stand-alone monitor with a Raspberry Pi4 a
     * Recommended to work on the GUI side of your Magic Mirror project. However, this can all be accomplished by using the command line. I will be walking you through the CLI (command-line interface) in a detailed manner for the newest person in the room to the CLI and/or Linux!
 - [ ] Smart Plug w/ App
     * Recommended so that you can turn the Magic Mirror on from anywhere on or off your network. I wake up in the morning and turn on my monitor from the bedroom before I go to my home office.
-    * Make sure you plug your power cable into this smart plug so you can turn your RP on and off via their app.
+    * Make sure you plug your power cable into this smart plug so you can turn your Raspberry Pi on and off via their app.
     * I'm using a "*Feit Electric Indoor Smart Plug*" with their app to accomplish this, but I'm sure they're plenty of similar options.
+***
+#Purchase Recommendations
+* Raspberry Pi 3 or 4 - Model B
+    * Most place will upcharge, but I didn't mind too much, I was just excited to start the project
+    * You have a few options where you can buy your Pi, I bought mine on amazon, but there are others!
+        * https://www.raspberrypi.com/products/raspberry-pi-4-model-b/?variant=raspberry-pi-4-model-b-2gb
+
+
+* Case + Heatsink + CPU cooling fan + Power cable
+   * I love the _iUniker Store_ bundle on Amazon: RP 4 Model B case, Fan ABS Case with Cooling Fan, heatsink. The fan dramatically cools your CPU down!
+   * This also gets 4 items off our list!
+        * https://www.amazon.com/Listed-Supply-Raspberry-iUniker-Heatsink/dp/B0963HHSWK?ref_=ast_sto_dp
+
+* MSI Modern MD241P 23.8" Full HD LCD Monitor (Matte Black)
+    * I love this monitor! 1920x1200 resolution w/ 75fps
+    * It also has a built-in speaker which I used to add a Lofi Hip-Hop soundtrack with the live YouTube girl studying 24/7 in her dorm (she should really take a break sometime...)
+    * The stand is very sturdy, has enough height to allow me to rotate the monitor 90° (portrait mode), and pivots left and right!
+        * https://www.walmart.com/ip/MSI-Modern-MD241P-23-8-Full-HD-LCD-Monitor-16-9-Matte-Black-Matte-Black/516693057
 
 
 ***
@@ -33,6 +52,8 @@ You can purchase some of these items in bundles that might save you some money. 
 
 
 For instance, I purchased a bundle with an aluminum casing and thermal sticker + thermal paste. My Rasberry Pi was burning up after 30 minutes and burned small circles through the thermal stickers. I went ahead and purchased a new plastic case, that included heatsinks w/ stickers and a fan to plug into the pins. My RP now runs much cooler, and quieter.
+
+Also, please look at the video input connector, I believe the RP3 has an actual HDMI port on it, while the RP4 has MicroHDMI port.
 
 ***
 # Software
