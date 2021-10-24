@@ -29,9 +29,11 @@ For my project, I decided to create a stand-alone monitor with a Raspberry Pi4 a
     * I'm using a "*Feit Electric Indoor Smart Plug*" with their app to accomplish this, but I'm sure they're plenty of similar options.
 ***
 # Purchase Recommendations
+***DISCLAIMER: I do NOT get paid for you clicking on these links in any way, shape, or form. I am simply adding items I purchased and that I would genuinely recommend to others that I was satisfied with. There may be better options out there for you and your budget  (while most of the items I chose are pretty reasonably priced).***
+
 **Raspberry Pi 3 or 4 - Model B**
 * Most places will upcharge, but I didn't mind too much, I was just excited to start the project
-* I purchased the RP4, which is considered overkill for this project. Feel free to use the RP3 to maintain a high image quality with the HDMI ports
+* I purchased the RP4, which is considered overkill for this project. Feel free to use the RP3 to maintain high image quality with the HDMI ports
 * You have a few options where you can buy your Pi, I bought mine on Amazon, but there are others!
     * https://www.raspberrypi.com/products/raspberry-pi-4-model-b/?variant=raspberry-pi-4-model-b-2gb
 
