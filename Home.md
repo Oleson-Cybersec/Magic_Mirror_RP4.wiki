@@ -8,5 +8,5 @@
 * *copy my entire config.js file in my "Code" section*
 * `nano config.js`
 * *paste the code inside by right-clicking*
-* Press the buttons: CTL + O (overwrite file)
-* Press the buttons: CTL + X (exit file)
+    * Press the buttons: CTL + O (overwrite file) [This will save the file]
+    * Press the buttons: CTL + X (exit file)
