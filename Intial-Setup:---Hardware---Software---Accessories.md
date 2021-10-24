@@ -29,22 +29,27 @@ For my project, I decided to create a stand-alone monitor with a Raspberry Pi4 a
     * I'm using a "*Feit Electric Indoor Smart Plug*" with their app to accomplish this, but I'm sure they're plenty of similar options.
 ***
 # Purchase Recommendations
-* Raspberry Pi 3 or 4 - Model B
-    * Most place will upcharge, but I didn't mind too much, I was just excited to start the project
-    * You have a few options where you can buy your Pi, I bought mine on amazon, but there are others!
-        * https://www.raspberrypi.com/products/raspberry-pi-4-model-b/?variant=raspberry-pi-4-model-b-2gb
+**Raspberry Pi 3 or 4 - Model B**
+* Most places will upcharge, but I didn't mind too much, I was just excited to start the project
+* I purchased the RP4, which is considered overkill for this project. Feel free to use the RP3 to maintain a high image quality with the HDMI ports
+* You have a few options where you can buy your Pi, I bought mine on Amazon, but there are others!
+    * https://www.raspberrypi.com/products/raspberry-pi-4-model-b/?variant=raspberry-pi-4-model-b-2gb
 
 
-* Case + Heatsink + CPU cooling fan + Power cable
-   * I love the _iUniker Store_ bundle on Amazon: RP 4 Model B case, Fan ABS Case with Cooling Fan, heatsink. The fan dramatically cools your CPU down!
-   * This also gets 4 items off our list!
-        * https://www.amazon.com/Listed-Supply-Raspberry-iUniker-Heatsink/dp/B0963HHSWK?ref_=ast_sto_dp
+**Case + Heatsink + CPU cooling fan + Power cable**
+* I love the _iUniker Store_ bundle on Amazon: RP 4 Model B case, Fan ABS Case with Cooling Fan, heatsink. The fan dramatically cools your CPU down!
+*This also gets 4 items off our list!
+    * https://www.amazon.com/Listed-Supply-Raspberry-iUniker-Heatsink/dp/B0963HHSWK?ref_=ast_sto_dp
 
-* MSI Modern MD241P 23.8" Full HD LCD Monitor (Matte Black)
-    * I love this monitor! 1920x1200 resolution w/ 75fps
-    * It also has a built-in speaker which I used to add a Lofi Hip-Hop soundtrack with the live YouTube girl studying 24/7 in her dorm (she should really take a break sometime...)
-    * The stand is very sturdy, has enough height to allow me to rotate the monitor 90° (portrait mode), and pivots left and right!
-        * https://www.walmart.com/ip/MSI-Modern-MD241P-23-8-Full-HD-LCD-Monitor-16-9-Matte-Black-Matte-Black/516693057
+**MSI Modern MD241P 23.8" Full HD LCD Monitor (Matte Black)**
+* I love this monitor! 1920x1200 resolution w/ 75fps
+* It also has a built-in speaker which I used to add a Lofi Hip-Hop soundtrack with the live YouTube girl studying 24/7 in her dorm (she should really take a break sometime...)
+* The stand is very sturdy, has enough height to allow me to rotate the monitor 90° (portrait mode), and pivots left and right!
+    * https://www.walmart.com/ip/MSI-Modern-MD241P-23-8-Full-HD-LCD-Monitor-16-9-Matte-Black-Matte-Black/516693057
+
+**Logitech Wireless Keyboard and Mouse**
+* Make sure that your peripherals have Plug-and-Play so that way, you don't need to download any drivers and will work immediately after you insert the USB dongle inside your Raspberry Pi's USB port!
+    * https://www.target.com/p/logitech-wireless-keyboard-and-mouse/-/A-79778651
 
 
 ***
