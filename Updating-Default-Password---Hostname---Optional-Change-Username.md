@@ -1,21 +1,4 @@
-### Table of Contents  
-[Part 1: Update Passwords](#part-1-update-passwords)
-
-[Part 2: Edit Raspberry Pi BIOS](#part-2-edit-raspberry-pi-bios)
-
-[Part 3: Login as 'root'](#part-3-login-as-root)
-
-[Part 4: Alter Username](#part-4-alter-username)
-
-[Part 5: Verify your Username got Updated Correctly](#part-5-verify-your-username-got-updated-correctly)
-
-[Part 6: Reboot and Reconfigure our BIOS](#part-6-reboot-and-reconfigure-our-bios)
-
-[Part 7: Review](#review-what-we-accomplished)
-
-***
-
-As a default, the Rasbian distro has default credentials of 
+As a default, the Rasbian distro gives you default credentials of 
 * User: pi
 * Pass: raspberry
 
